@@ -1,0 +1,51 @@
+import React from 'react';
+
+const MaterialIcon: React.FC<{ iconName: string; className?: string }> = ({ iconName, className }) => (
+    <span className={`material-symbols-outlined ${className}`}>{iconName}</span>
+);
+
+export const UploadIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="upload" className={className} />;
+export const DownloadIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="download" className={className} />;
+export const PlusIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="add" className={className} />;
+export const TrashIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="delete" className={className} />;
+export const ExportIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="ios_share" className={className} />;
+export const EyeIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="visibility" className={className} />;
+export const EyeSlashIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="visibility_off" className={className} />;
+export const ZoomInIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="zoom_in" className={className} />;
+export const ZoomOutIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="zoom_out" className={className} />;
+export const GridIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="grid_view" className={className} />;
+export const PencilSquareIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="edit_square" className={className} />;
+export const Bars3Icon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="drag_handle" className={className} />;
+export const ChevronDownIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="expand_more" className={className} />;
+export const ArrowPathIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="sync" className={className} />;
+export const ActualSizeIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="fullscreen" className={className} />;
+export const TextIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="title" className={className} />;
+export const BoldIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_bold" className={className} />;
+export const ItalicIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_italic" className={className} />;
+export const UnderlineIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_underlined" className={className} />;
+export const AlignLeftIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_align_left" className={className} />;
+export const AlignCenterIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_align_center" className={className} />;
+export const AlignRightIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="format_align_right" className={className} />;
+export const UppercaseIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="text_increase" className={className} />;
+export const LowercaseIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="text_decrease" className={className} />;
+export const ImagePlusIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="add_photo_alternate" className={className} />;
+export const TextPlusIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="post_add" className={className} />;
+export const CenterGuidesIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="filter_center_focus" className={className} />;
+export const SquareIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="crop_square" className={className} />;
+export const LandscapeIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="crop_16_9" className={className} />;
+export const PortraitIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="crop_portrait" className={className} />;
+export const DocumentDuplicateIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="content_copy" className={className} />;
+export const LinkIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="link" className={className} />;
+export const ChainBrokenIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="link_off" className={className} />;
+export const VerticalAlignTopIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="vertical_align_top" className={className} />;
+export const VerticalAlignMiddleIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="vertical_align_center" className={className} />;
+export const VerticalAlignBottomIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="vertical_align_bottom" className={className} />;
+export const ShapeIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="interests" className={className} />;
+export const RectangleIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="rectangle" className={className} />;
+export const EllipseIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="circle" className={className} />;
+export const AlignObjectsLeftIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_horizontal_left" className={className} />;
+export const AlignObjectsRightIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_horizontal_right" className={className} />;
+export const AlignObjectsCenterIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_horizontal_center" className={className} />;
+export const AlignObjectsTopIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_vertical_top" className={className} />;
+export const AlignObjectsBottomIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_vertical_bottom" className={className} />;
+export const AlignObjectsMiddleIcon: React.FC<{ className?: string }> = ({ className }) => <MaterialIcon iconName="align_vertical_center" className={className} />;

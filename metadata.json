@@ -1,0 +1,6 @@
+{
+  "name": "Asset Crop Manager",
+  "description": "A web application for cropping and managing photo assets in multiple formats with advanced adjustment features and precise export controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
