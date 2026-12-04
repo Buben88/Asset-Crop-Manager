@@ -1,7 +1,23 @@
 {
   "name": "asset-crop-manager",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "Crop, compose and batch-export one visual into every social and ad format, with safe areas and anchored layers.",
+  "license": "MIT",
+  "author": "Ruben Piemari Cereda",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Buben88/asset-crop-manager.git"
+  },
+  "keywords": [
+    "image-cropping",
+    "social-media",
+    "asset-management",
+    "batch-export",
+    "design-tools",
+    "react",
+    "vite"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
